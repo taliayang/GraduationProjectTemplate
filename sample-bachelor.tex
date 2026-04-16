@@ -1,0 +1,70 @@
+% !Mode:: "TeX:UTF-8"
+\documentclass[bachelor,openany,oneside]{buaathesis}
+
+% 参考文献
+\usepackage{gbt7714}
+\citestyle{numerical}
+
+% 额外宏包
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{needspace}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+\titleformat{\paragraph}[block]{\normalfont\bfseries}{}{0pt}{}
+\titlespacing{\paragraph}{0pt}{.5\baselineskip}{.5\baselineskip}
+
+\begin{document}
+% 关闭彩色超链接，参考文献编号、图表题注与交叉引用在 PDF 中显示为黑色
+\hypersetup{hidelinks}
+\captionsetup{labelfont={color=black},textfont={color=black}}
+
+% 用户信息
+\include{data/frontmatter/com_info}
+\include{data/frontmatter/bachelor_info}
+
+% 任务书信息
+\include{data/frontmatter/assign}
+
+% 页眉页脚样式
+\pagestyle{mainmatter}
+% 封面、任务书、声明
+\maketitle
+% 摘要
+\include{data/frontmatter/abstract}
+% 目录
+\tableofcontents
+% 插图清单
+\listoffigures
+% 附表清单
+\listoftables
+
+% 正文页码样式
+\mainmatter
+
+% 正文
+\include{data/chapters/chapter1-intro}
+\include{data/chapters/chapter2-theory}
+\include{data/chapters/chapter3-design}
+\include{data/chapters/chapter4-evaluation}
+\include{data/backmatter/conclusion}
+
+% 致谢
+\include{data/backmatter/acknowledgement}
+% 参考文献
+\include{data/backmatter/reference}
+
+% 附录
+\appendix
+\include{data/appendices/appendix1-work}
+\include{data/appendices/appendix2-survey}
+
+% 攻读学位期间成果
+\include{data/backmatter/achievements}
+
+\end{document}
