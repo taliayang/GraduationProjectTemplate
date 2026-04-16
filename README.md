@@ -16,6 +16,10 @@
 
 当前仓库以本科论文正文为主，不再在根目录维护 `master` 与 `kaitireport` 多入口；相关模板样例已归档到 `archive/template-examples/`。
 
+模版效果预览：
+
+- [本科毕业设计论文模板预览 PDF](docs/preview/bachelor-template-preview.pdf)
+
 ## 依赖
 
 模板依赖 v2.0 及以上版本的 ctex 包，请使用较新版本的 LaTeX 发行版。

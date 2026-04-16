@@ -32,6 +32,8 @@
 *.swp
 *.thm
 *.pdf
+!docs/preview/
+!docs/preview/bachelor-template-preview.pdf
 *.zip
 .DS_Store
 /local_fonts
